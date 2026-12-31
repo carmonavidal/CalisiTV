@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-name="CanalLibre TV"
+#EXTINF:-1 tvg-chno="101" group-title="Documentales",Señal Abierta HLS
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-chno="102" group-title="Ciencia",Órbita HD
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+#EXTINF:-1 tvg-chno="103" group-title="Cine",Cine Abierto
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 tvg-chno="104" group-title="Deportes",Estadio Demo
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4

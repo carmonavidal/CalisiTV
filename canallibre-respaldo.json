@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-30T21:15:34.219Z",
+  "groups": [
+    {
+      "id": "cine-series",
+      "name": "Cine y series",
+      "description": "Plataformas de películas, estrenos y catálogos bajo demanda."
+    },
+    {
+      "id": "video-en-vivo",
+      "name": "Vídeo y directo",
+      "description": "Transmisiones abiertas, canales creativos y televisión gratuita."
+    },
+    {
+      "id": "deportes-musica",
+      "name": "Deportes y música",
+      "description": "Eventos deportivos, conciertos y listas de audio para el salón."
+    },
+    {
+      "id": "utilidades",
+      "name": "Utilidades TV",
+      "description": "Reproductores locales, explorador USB y herramientas de red."
+    }
+  ],
+  "apps": [
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "groupId": "cine-series",
+      "packageName": "com.netflix.ninja",
+      "webUrl": "https://www.netflix.com",
+      "accentColor": "#E50914",
+      "monogram": "N",
+      "description": "Series, películas y documentales en 4K HDR",
+      "favorite": true
+    },
+    {
+      "id": "prime-video",
+      "name": "Prime Video",
+      "groupId": "cine-series",
+      "packageName": "com.amazon.amazonvideo.livingroom",
+      "webUrl": "https://www.primevideo.com",
+      "accentColor": "#00A8E1",
+      "monogram": "PV",
+      "description": "Catálogo de cine, originales y alquiler digital",
+      "favorite": true
+    },
+    {
+      "id": "disney-plus",
+      "name": "Disney+",
+      "groupId": "cine-series",
+      "packageName": "com.disney.disneyplus",
+      "webUrl": "https://www.disneyplus.com",
+      "accentColor": "#1E40AF",
+      "monogram": "D+",
+      "description": "Cine familiar, animación, clásicos y documentales",
+      "favorite": false
+    },
+    {
+      "id": "max",
+      "name": "Max",
+      "groupId": "cine-series",
+      "packageName": "com.wbd.stream",
+      "webUrl": "https://www.max.com",
+      "accentColor": "#3B5BDB",
+      "monogram": "MX",
+      "description": "Estrenos de cine y series dramáticas",
+      "favorite": false
+    },
+    {
+      "id": "youtube-tv",
+      "name": "YouTube",
+      "groupId": "video-en-vivo",
+      "packageName": "com.google.android.youtube.tv",
+      "webUrl": "https://www.youtube.com/tv",
+      "accentColor": "#DC2626",
+      "monogram": "YT",
+      "description": "Vídeo bajo demanda y emisiones en directo",
+      "favorite": true
+    },
+    {
+      "id": "pluto-tv",
+      "name": "Pluto TV",
+      "groupId": "video-en-vivo",
+      "packageName": "tv.pluto.android",
+      "webUrl": "https://pluto.tv",
+      "accentColor": "#E5A93C",
+      "monogram": "PL",
+      "description": "Canales lineales gratuitos con guía integrada",
+      "favorite": false
+    },
+    {
+      "id": "plex",
+      "name": "Plex",
+      "groupId": "video-en-vivo",
+      "packageName": "com.plexapp.android",
+      "webUrl": "https://app.plex.tv",
+      "accentColor": "#D97706",
+      "monogram": "PX",
+      "description": "Servidor multimedia personal y canales gratis",
+      "favorite": false
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "groupId": "video-en-vivo",
+      "packageName": "tv.twitch.android.app",
+      "webUrl": "https://www.twitch.tv",
+      "accentColor": "#4F46E5",
+      "monogram": "TW",
+      "description": "Directos interactivos y torneos en vivo",
+      "favorite": false
+    },
+    {
+      "id": "spotify-tv",
+      "name": "Spotify",
+      "groupId": "deportes-musica",
+      "packageName": "com.spotify.tv.android",
+      "webUrl": "https://open.spotify.com",
+      "accentColor": "#16A34A",
+      "monogram": "SP",
+      "description": "Álbumes, pódcasts y listas ambientales",
+      "favorite": true
+    },
+    {
+      "id": "dazn",
+      "name": "DAZN",
+      "groupId": "deportes-musica",
+      "packageName": "com.dazn",
+      "webUrl": "https://www.dazn.com",
+      "accentColor": "#334155",
+      "monogram": "DZ",
+      "description": "Competiciones y resúmenes deportivos en directo",
+      "favorite": false
+    },
+    {
+      "id": "kodi",
+      "name": "Kodi",
+      "groupId": "utilidades",
+      "packageName": "org.xbmc.kodi",
+      "webUrl": "https://kodi.tv",
+      "accentColor": "#0284C7",
+      "monogram": "KD",
+      "description": "Centro multimedia local para archivos USB y red",
+      "favorite": false
+    },
+    {
+      "id": "vlc-tv",
+      "name": "VLC Media",
+      "groupId": "utilidades",
+      "packageName": "org.videolan.vlc",
+      "webUrl": "https://www.videolan.org",
+      "accentColor": "#EA580C",
+      "monogram": "VL",
+      "description": "Reproductor universal para vídeo USB, IPTV y MKV",
+      "favorite": true
+    }
+  ],
+  "channels": [
+    {
+      "id": "ch-costa-norte",
+      "number": 101,
+      "name": "Señal Abierta HLS",
+      "category": "Documentales",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "streamType": "hls",
+      "description": "Emisión adaptativa HLS de prueba pública para comprobar la reproducción continua en tu televisor.",
+      "artworkUrl": "/src/assets/images/channel_nature_doc_1798658393920.jpg",
+      "favorite": true,
+      "isPublicDemo": true
+    },
+    {
+      "id": "ch-orbita",
+      "number": 102,
+      "name": "Órbita HD",
+      "category": "Ciencia",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+      "streamType": "mp4",
+      "description": "Cortometraje de ciencia ficción de licencia abierta en alta definición para calibración de pantalla.",
+      "artworkUrl": "/src/assets/images/channel_space_earth_1798658394055.jpg",
+      "favorite": true,
+      "isPublicDemo": true
+    },
+    {
+      "id": "ch-cine-abierto",
+      "number": 103,
+      "name": "Cine Abierto",
+      "category": "Cine",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+      "streamType": "mp4",
+      "description": "Película independiente de código abierto ideal para probar audio y nitidez de imagen.",
+      "artworkUrl": "/src/assets/images/channel_cinema_night_1798658395007.jpg",
+      "favorite": false,
+      "isPublicDemo": true
+    },
+    {
+      "id": "ch-arena-nocturna",
+      "number": 104,
+      "name": "Estadio Demo",
+      "category": "Deportes",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "streamType": "mp4",
+      "description": "Canal de referencia con vídeo fluido para ajustar contraste y fluidez en modos deportivos.",
+      "artworkUrl": "/src/assets/images/channel_stadium_night_1798658394245.jpg",
+      "favorite": false,
+      "isPublicDemo": true
+    }
+  ],
+  "lastChannelId": "ch-costa-norte"
+}
